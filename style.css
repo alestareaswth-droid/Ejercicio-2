@@ -1,0 +1,142 @@
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+}
+
+input[type=number] { -moz-appearance:textfield; }
+
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(43, 43, 43);
+}
+
+body{
+    background-color: #191919;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h4{
+    font-weight: 600;
+    margin-bottom: 0.2em;
+    background: linear-gradient(to right, gray, white, white, gray);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: textoanimado 2.5s linear infinite;
+
+}
+
+h2{
+    background: linear-gradient(to right, #8ae4ff, #4586ff, #4586ff, #8ae4ff);
+    background-size: 200%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: textoanimado 2.5s linear infinite;
+}
+
+section{
+    display: flex;
+    flex-direction: row;
+    justify-items: space-evenly;
+}
+
+label{
+    color: lightgray;
+}
+
+.formulario{
+    margin: 3rem;
+    padding: 1rem 2rem 3rem;
+    border-radius: 1rem;
+    border: 1px solid lightgray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #191919;
+    width: 45%;
+    height: 60vh;
+    align-self: center;
+    text-align: center;
+}
+
+* > input{
+    cursor: text;
+    outline: none;
+    border: none;
+    border: 1px solid lightgray;
+    background-color: #191919;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    text-align: center;
+    color:white;
+    font-weight: 600;
+    width: 82%;
+    transition: all 0.25s ease;
+}
+
+button{
+    cursor: pointer;
+    outline: none;
+    border: none;
+    border-radius: 1rem;
+    padding: 0.5em 1em;
+    color: white;
+    font-weight: 600;
+    background: linear-gradient(to right, #8ae4ff, #4586ff, #4586ff, #8ae4ff);
+    background-size: 200%;
+    width: 80%;
+    animation: textoanimado 15s linear infinite;
+    transition: all 0.25s ease;
+}
+
+button:hover{
+    transform: translateY(-0.2em);
+    box-shadow: 0.5em 0.5em 1em rgba(0, 0, 0, 0.336);
+}
+
+* > input:hover, * > input:focus{
+    box-shadow: 0.5em 0.5em 1em rgba(0, 0, 0, 0.336);
+}
+
+p{
+    color: lightgray;
+    font-size: 0.9em;
+}
+
+@keyframes textoanimado {
+    to{
+        background-position: 200%;
+    }
+}
+
+/* CSS DE LA TABLA NO VUELVO A COMPLICARME TANTO */
+
+table {
+    color: rgb(238, 238, 238);
+}
+
+/* Encabezado de la tabla */
+thead{
+    background: linear-gradient(to top, #8ae4ff, #4586ff);
+    color: white;
+}
+
+th{
+    color: white;
+}
+
+td {
+    text-align: center;
+    border: 1px solid gray;
+    font-weight: 300;
+    color: white;
+}
+
+tbody tr:hover {
+    background: rgb(235, 213, 255);
+    cursor: pointer;
+}

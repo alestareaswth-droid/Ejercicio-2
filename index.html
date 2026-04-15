@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <div class="formulario">
+            <h2>Salario de empleados</h2>
+            <h4>Ingrese nombre del empleado</h4>
+            <input type="text" name="Nombre" id="nombre">
+            <h4>Ingrese salario por hora</h4>
+            <input type="number" name="PagoH" id="pagoH">
+            <h4>Ingrese horas trabajadas</h4>
+            <input type="number" name="Horas" id="horas">
+            <p id="mensaje" class="mensaje"> </p>
+            <button id="registrar">Calcular salarios</button>
+        </div>
+        <div class="formulario">
+            <h4>Promedio general de los estudiantes:</h4>
+            <label id="TotalPlanilla">0</label>
+            <h4>Empleado con mayor salario:</h4>
+            <label id="mayor">NA</label>
+            <h4>Empleado con menor salario:</h4>
+            <label id="menor">NA</label>
+        </div>
+    </section>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Empleado</th>
+                <th>Pago por hora</th>
+                <th>Horas trabajadas</th>
+                <th>Horas extra</th>
+                <th>Pago Horas Extra</th>
+                <th>Salario final</th>
+            </tr>
+        </thead>
+
+        <tbody id="Empleados"></tbody>
+    </table>
+
+    <script src="salarios.js"></script>
+</body>
+</html>
+
+<!-- Desarrolle un sistema de planilla que permita registrar 
+ empleados ingresando su nombre, salario por hora y horas 
+ trabajadas. El sistema debe calcular el salario base y, 
+ en caso de existir horas extra (más de 40 horas), calcularla
+ s al doble. El salario final debe mostrarse en una tabla. 
+ Al final, el sistema debe mostrar el total pagado en planilla,
+ el empleado con mayor salario y el empleado con menor salario. -->
